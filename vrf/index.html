@@ -118,6 +118,7 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
 }
 .hero-pic{display:block;width:100%;height:auto;max-width:620px;aspect-ratio:16/8;object-fit:cover;object-position:center 40%;border-radius:14px;border:1px solid #334155;margin-top:1.6rem;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 @media(max-width:767px){.hero-pic{display:none}}
+.bz{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}.bc{position:relative;background:linear-gradient(160deg,#16233b 0%,var(--card) 60%);border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.4rem 1.4rem;overflow:hidden}.bc:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--blue),transparent)}.bc .ic{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:rgba(14,165,233,.12);border:1px solid rgba(14,165,233,.35);margin-bottom:.8rem}.bc .ic svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.bc h3{font-size:1.15rem;margin:0 0 .5rem}.bc ul{list-style:none;margin:0;padding:0}.bc li{position:relative;padding-right:1.3rem;color:var(--mut);font-size:.95rem;margin:.35rem 0;line-height:1.55}.bc li:before{content:"";position:absolute;right:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--blue)}.bc a{display:inline-block;margin-top:.8rem;color:var(--blue);font-weight:700;font-size:.92rem;text-decoration:none}@media(max-width:767px){.bz{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HVACBusiness", "name": "פרקטי-קור", "alternateName": ["פרקטיקור", "פרקטי קור", "PractiCool", "Practi Cool"], "url": "https://practicool.co.il/", "telephone": "+972-51-500-2490", "email": "practicoolisrael@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "פתח תקווה", "addressCountry": "IL"}, "areaServed": "מירושלים ועד נתניה", "sameAs": ["https://www.instagram.com/practicoolisrael/", "https://www.youtube.com/@practicool-vrf"]}</script>
 </head>
@@ -147,7 +148,7 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
     <div class="fg"><label for="n">שם מלא *</label><input id="n" name="שם" required autocomplete="name"></div>
     <div class="fg"><label for="p">טלפון *</label><input id="p" name="טלפון" type="tel" required autocomplete="tel" inputmode="tel"></div>
     <div class="fg"><label for="c">עיר *</label><input id="c" name="עיר" required></div>
-    <div class="fg"><span class="lbl">סוג נכס</span><div class="chips" role="radiogroup" aria-label="סוג נכס"><label><input type="radio" name="סוג נכס" value="דירה חדשה מקבלן" checked><span>דירה חדשה</span></label><label><input type="radio" name="סוג נכס" value="דירה קיימת"><span>דירה קיימת</span></label><label><input type="radio" name="סוג נכס" value="וילה / בית פרטי"><span>וילה / בית</span></label></div></div>
+    <div class="fg"><span class="lbl">סוג נכס</span><div class="chips" role="radiogroup" aria-label="סוג נכס"><label><input type="radio" name="סוג נכס" value="דירה חדשה מקבלן" checked><span>דירה חדשה</span></label><label><input type="radio" name="סוג נכס" value="דירה קיימת"><span>דירה קיימת</span></label><label><input type="radio" name="סוג נכס" value="וילה / בית פרטי"><span>וילה / בית</span></label><label><input type="radio" name="סוג נכס" value="עסק / משרד"><span>עסק / משרד</span></label><label><input type="radio" name="סוג נכס" value="קבלן / יזם"><span>קבלן / יזם</span></label></div></div>
     <div class="fg"><label for="r">סיבת הפנייה / הערות</label><textarea id="r" name="סיבת הפנייה" rows="2" placeholder="לדוגמה: דירה חדשה בלוד, מסירה בעוד 4 חודשים"></textarea></div>
     <input type="checkbox" name="botcheck" class="pc-hp" tabindex="-1" autocomplete="off">
     <button class="btn-main" type="submit">קבלו הצעת מחיר ל-VRF</button>
@@ -173,6 +174,17 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
   <div class="pc"><div class="big">200+</div><h3>פרויקטים</h3><p>12 שנות ניסיון בתכנון והתקנת מיזוג בדירות קבלן, דירות קיימות ובתים פרטיים.</p></div>
   <div class="pc"><div class="big">3 שנים</div><h3>אחריות יצרן + אחריות התקנה</h3><p>אחריות היצרן לשלוש שנים, ובמקביל אחריות שלנו על עבודת ההתקנה.</p></div>
   <div class="pc"><div class="big">3D</div><h3>תכנון בתלת־ממד</h3><p>רואים מראש את מיקום היחידות, הנמכות הגבס והגרילים בדירה – בלי הפתעות בשטח.</p><a href="#tour3d">איך זה עובד ↓</a></div>
+ </div>
+</section>
+
+<section class="sec" id="biz" style="padding-top:0">
+ <h2 class="st">VRF גם לעסקים, לפרויקטים ולמתחמים</h2>
+ <p class="ss">אותה שיטת עבודה – תכנון מראש, הדמיה בתלת־ממד והתקנה נקייה – בכל סוג נכס</p>
+ <div class="bz">
+  <div class="bc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg></span><h3>עסקים ומשרדים</h3><ul><li>יחידה נפרדת לכל משרד, חדר ישיבות או אזור עבודה</li><li>שליטה נפרדת בכל חלל – כל אחד מקרר רק את מה שצריך</li><li>מעבה חיצוני אחד במקום שורת מזגנים על הקיר</li></ul></div>
+  <div class="bc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></span><h3>פרויקטים מרובי דירות</h3><ul><li>הצעת מחיר מסודרת לכל טיפוסי הדירות בפרויקט</li><li>הכנת תשתיות מיזוג בשלב הבנייה – מעברים, צנרת, חשמל וניקוז</li><li>תיאום מראש מול הצוות שלכם, ופחות שינויים במסירה</li></ul><a href="https://practicool.co.il/kablanim-umeatzvim.html">לקבלנים, ליזמים ולמעצבים ←</a></div>
+  <div class="bc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-5h6v5"/></svg></span><h3>מתחמים ומבני מסחר</h3><ul><li>תכנון מערכת לכל יחידה במתחם, מהתוכנית ועד ההפעלה</li><li>הכנת תשתיות והצעת מחיר לפרויקט כולו</li><li>הדמיה בתלת־ממד שאפשר להציג ללקוחות ולשוכרים</li></ul></div>
+  <div class="bc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5"/></svg></span><h3>וילות ובתים פרטיים</h3><ul><li>כמה קומות וחדרים רבים – יחידה מתאימה לכל חלל</li><li>נסתרת בגבס או עילית, לפי מה שנכון לכל חדר</li><li>תכנון גבס וגרילים יחד עם המעצב או האדריכל</li></ul></div>
  </div>
 </section>
 
