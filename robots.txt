@@ -3,37 +3,58 @@ Allow: /
 
 # Search engines
 User-agent: Googlebot
-Allow: /
-
 User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
 Allow: /
 
-# AI search and assistants
+# OpenAI - ChatGPT
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: GPTBot
 Allow: /
 
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
+# Anthropic - Claude
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
+# Google - Gemini / AI Overviews
 User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Meta AI
+User-agent: meta-webindexer
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+Allow: /
+
+# Apple Intelligence / Siri
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazon - Alexa
+User-agent: Amazonbot
+Allow: /
+
+# DuckDuckGo AI
+User-agent: DuckAssistBot
+Allow: /
+
+# Mistral
+User-agent: MistralAI-User
+User-agent: MistralAI-Training
+Allow: /
+
+# Cohere / Common Crawl
+User-agent: cohere-ai
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://practicool.co.il/sitemap.xml
