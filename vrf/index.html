@@ -54,7 +54,7 @@ h1 span{color:var(--blue)}
 .btn-wa{display:block;text-align:center;background:var(--wa);color:#fff;border-radius:8px;padding:.8rem;text-decoration:none;font-weight:700}
 .btn-wa:hover{background:var(--wa2)}
 .fg .lbl{display:block;font-size:.86rem;font-weight:500;color:#cbd5e1;margin-bottom:.25rem}
-.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}.chips label{margin:0;cursor:pointer}.chips input{position:absolute;opacity:0;pointer-events:none}.chips span{display:block;text-align:center;padding:.7rem .3rem;border:1px solid #334155;border-radius:8px;background:var(--input);color:#cbd5e1;font-size:.92rem;font-weight:500;transition:.15s}.chips input:checked+span{border-color:var(--blue);background:rgba(14,165,233,.16);color:#fff;font-weight:700}.chips input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}.chips label{margin:0;cursor:pointer}.chips input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;right:0;top:0}.chips label{position:relative}.chips span{display:block;text-align:center;padding:.7rem .3rem;border:1px solid #334155;border-radius:8px;background:var(--input);color:#cbd5e1;font-size:.92rem;font-weight:500;transition:.15s}.chips input:checked+span{border-color:var(--blue);background:rgba(14,165,233,.16);color:#fff;font-weight:700}.chips input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
 .trust{text-align:center;color:#94a3b8;font-size:.8rem;margin:.55rem 0 0}
 .btn-wa.ghost{background:transparent;border:1.5px solid var(--wa);color:#4ade80;padding:.7rem}.btn-wa.ghost:hover{background:var(--wa);color:#fff}
 .priv{color:var(--mut);font-size:.75rem;text-align:center;margin-top:.7rem}
@@ -116,6 +116,8 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
  footer{padding-bottom:5.5rem}
  .float-wa{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--wa);color:#fff;justify-content:center;gap:.5rem;padding:.95rem;font-weight:700;text-decoration:none;box-shadow:0 -4px 15px rgba(0,0,0,.4)}
 }
+.hero-tag{display:none}
+@media(max-width:767px){.hero-tag{display:block;position:absolute;top:168px;left:50%;transform:translateX(-50%);white-space:nowrap;background:rgba(8,12,24,.82);border:1px solid var(--blue);color:#fff;font-size:.85rem;font-weight:700;padding:.35rem .8rem;border-radius:999px}}
 </style>
 </head>
 <body>
@@ -125,6 +127,7 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
 </header>
 
 <section class="hero" id="top">
+ <div class="hero-tag" aria-hidden="true">▲ זה המזגן – מוסתר בתקרה, רואים רק את הגריל</div>
  <div class="hero-in">
   <div>
    <h1>מערכת <span>VRF</span> לדירה – מזגן שקט בכל חדר, שליטה נפרדת לכל חדר</h1>
@@ -206,12 +209,12 @@ footer{text-align:center;color:var(--mut);font-size:.88rem;padding:2rem 5% 2.5re
  <h2 class="st">מהשטח – פרויקטי VRF שלנו</h2>
  <p class="ss">צילומים אמיתיים מהתקנות VRF של פרקטי-קור</p>
  <div class="gal">
-  <figure class="w"><img src="real-gallery-08.webp" style="object-position:center 30%" alt="סלון עם גרילים קוויים בהנמכת גבס" loading="lazy"><figcaption>VRF בדירת מגורים</figcaption></figure>
+  <figure class="w"><img src="real-gallery-04.webp" style="object-position:center 12%" alt="מתקין מרכיב גריל קווי של מזגן VRF נסתר במטבח" loading="lazy"><figcaption>התקנת גריל קווי – יציאת האוויר של המזגן הנסתר</figcaption></figure>
   <figure class="t"><img src="real-slot-living.webp" alt="פתח סלוט מעל קיר הטלוויזיה" loading="lazy"><figcaption>VRF – יחידה נסתרת בסלון</figcaption></figure>
   <figure class="t"><img src="real-gallery-01.webp" alt="מעבה VRF" loading="lazy"><figcaption>מעבה VRF</figcaption></figure>
   <figure><img src="real-gallery-05.webp" alt="VRF בדופלקס" loading="lazy"><figcaption>VRF בדופלקס</figcaption></figure>
   <figure><img src="real-gallery-09.webp" alt="גריל קווי במסדרון" loading="lazy"><figcaption>VRF בדירה חדשה</figcaption></figure>
-  <figure class="w"><img src="real-gallery-04.webp" style="object-position:center 12%" alt="התקנת גרילים במטבח" loading="lazy"><figcaption>VRF – שלב הגמר</figcaption></figure>
+  <figure class="w"><img src="real-gallery-08.webp" style="object-position:center 30%" alt="סלון עם גרילים קוויים בהנמכת גבס" loading="lazy"><figcaption>המזגן מוסתר בהנמכה – רואים רק את הגריל</figcaption></figure>
   <figure class="w"><img src="real-gallery-03.webp" alt="מערכת VRF לפני התקנה" loading="lazy"><figcaption>מערכת VRF לפני התקנה</figcaption></figure>
  </div>
 </section>
