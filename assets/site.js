@@ -46,7 +46,7 @@ function render(){
  res.innerHTML=cards.map(function(c){
   var rows='';
   if(c.p.il)rows+='<div class="pcs-row"><span>טורנדו, אלקטרה, תדיראן ועוד</span><b>'+nf(c.p.il[0])+' – '+nf(c.p.il[1])+' ₪</b></div>';
-  if(c.p.jp)rows+='<div class="pcs-row"><span>מיצובישי, דייקין</span><b>החל מ-'+nf(c.p.jp[0])+' ₪</b></div>';
+  if(c.p.jp)rows+='<div class="pcs-row"><span>מיצובישי הבי</span><b>החל מ-'+nf(c.p.jp[0])+' ₪</b></div>';
   var badge=c.off?'<span class="pcs-badge no">לא מתאים למסתור קטן בדירה כזו</span>':(c.rec?'<span class="pcs-badge">מתאים לכם</span>':'');
   var nm=c.o.n,ds=c.o.d;
   if(rooms==='6'&&c.o.k==='mini'){nm='מיני מרכזי + עילי בחדר הורים';ds='בדירת 6 חדרים: מיני לסלון ולחדרים · מזגן עילי בחדר ההורים'}
