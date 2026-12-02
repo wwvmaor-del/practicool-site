@@ -1880,3 +1880,5 @@ main .pcw-dark h1:not(.e1a2b2bf){font-size:clamp(30px,3.4vw,50px)!important;line
  .e1a2bcdd{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;justify-content:flex-start!important;align-items:stretch!important;padding:4px 2px 14px}
  .e1a2bcdd>.pcw-card{flex:0 0 84%!important;width:84%!important;scroll-snap-align:center}
 }
+.t2-basis .txt p.t2-src{margin-top:8px!important;font-size:14px!important;color:#4A5866!important}
+.t2-basis .txt p.t2-src a{color:var(--t2-navy2)!important;font-weight:700;display:inline-block;padding:6px 2px}
