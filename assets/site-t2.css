@@ -1852,3 +1852,31 @@ main .pcw-dark h1:not(.e1a2b2bf){font-size:clamp(30px,3.4vw,50px)!important;line
 .pc-pcard li:not(:last-child) b{font-size:16.5px!important;font-weight:700!important}
 .pcw-card p,.pcw-card .elementor-icon-box-description{font-size:15px!important;color:#334155!important}
 .pcw-dark .pcw-card p,.pcw-dark .pcw-card .elementor-icon-box-description{color:#D3DEE8!important}
+
+/* ===== round 4: proof, ranking basis, shorter page ===== */
+.t2-stars::before{content:'★★★★★';color:var(--t2-gold);letter-spacing:2px;font-style:normal}
+.t2-rev{background:#fff;padding:60px 20px}
+.t2-rev-in{max-width:1180px;margin:0 auto;text-align:center}
+.t2-rev h2{font-size:clamp(28px,4vw,42px);color:var(--t2-navy);margin:0 0 26px;font-weight:900}
+.t2-score{display:inline-flex;align-items:center;gap:8px;font-family:Heebo,sans-serif;font-size:.62em;background:#FBF5E2;border:1px solid rgba(201,162,39,.5);border-radius:999px;padding:4px 14px;vertical-align:middle;margin-inline-start:8px;color:var(--t2-navy)}
+.t2-rvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;text-align:right}
+.t2-rv{margin:0;background:#F6F9FC;border:1px solid #E1E8F0;border-top:4px solid var(--t2-gold);border-radius:16px;padding:20px 20px 16px;display:flex;flex-direction:column;gap:10px}
+.t2-rv blockquote{margin:0;font:400 16px/1.65 Heebo,sans-serif;color:#22313F;flex:1}
+.t2-rv figcaption{font:800 15px Heebo,sans-serif;color:var(--t2-navy)}
+.t2-rv figcaption span{font-weight:400;color:#5B6B7A}
+.t2-rvall{display:inline-block;margin-top:22px;font:800 16px Heebo,sans-serif;color:var(--t2-navy2);padding:10px 4px}
+.t2-basis .txt{background:#FBF5E2!important;border:1px solid rgba(201,162,39,.45);border-inline-start:4px solid var(--t2-gold);border-radius:12px;padding:14px 16px!important;max-width:900px;margin:0 auto 6px}
+.t2-basis .txt p{font-size:15px!important;line-height:1.6!important;color:#2B3947!important;margin:0!important;text-align:right!important}
+.t2-vrfimg{aspect-ratio:16/10!important;object-fit:cover!important}
+.t2-more{display:none}
+@media(max-width:767px){
+ .t2-rev{padding:44px 16px}
+ .t2-rvgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;margin-inline:-4px}
+ .t2-rv{flex:0 0 84%;scroll-snap-align:center}
+ .pcw-tw.t2-clip{max-height:372px;overflow:hidden!important;position:relative}
+ .pcw-tw.t2-clip::after{content:'';position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(transparent,#fff)}
+ .t2-more{display:block;margin:12px auto 0;min-height:48px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--t2-gold);background:#fff;color:var(--t2-navy);font:800 16px Heebo,sans-serif}
+ /* "why us" cards: swipe */
+ .e1a2bcdd{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;justify-content:flex-start!important;align-items:stretch!important;padding:4px 2px 14px}
+ .e1a2bcdd>.pcw-card{flex:0 0 84%!important;width:84%!important;scroll-snap-align:center}
+}
