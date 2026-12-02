@@ -1678,3 +1678,207 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .pcw-header .nav a:hover{color:#2448A8!important}
 .pcw-header .pcw-burger{color:#0F2A4A!important;border-color:#cfd8e3!important;background:#fff!important}
 .hdr.open .nav a{border-top-color:#e3e8ee!important}
+
+/* ===== THEME 2 (Dec 2026) — visual layer only, no content changes =====
+   brand: navy #0A2236 / #0F3C5F, gold #C9A227, WhatsApp green for every WhatsApp action */
+:root{--t2-navy:#0A2236;--t2-navy2:#0F3C5F;--t2-gold:#C9A227;--t2-gold2:#E9CF7A;--t2-ink:#12212E}
+h1.elementor-heading-title,h2.elementor-heading-title,.pc-art h1,.pc-art h2,.pc-phead h1{font-family:'Frank Ruhl Libre','Heebo',serif!important;font-weight:900!important;letter-spacing:0!important}
+
+/* --- header: phone that sells + WhatsApp --- */
+.pcw-header .in{padding-block:8px}
+.t2-tel{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--t2-navy);padding:5px 6px 5px 16px;border:1.5px solid var(--t2-gold);border-radius:999px;background:#fff;box-shadow:0 4px 14px rgba(201,162,39,.18);transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.t2-tel:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,162,39,.32)}
+.t2-tel .t2-ic{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--t2-gold2),var(--t2-gold));display:grid;place-items:center;flex:0 0 auto}
+.t2-tel .t2-ic svg{width:18px;height:18px;color:var(--t2-navy)}
+.t2-tel .t2-tx{display:flex;flex-direction:column;line-height:1.05;text-align:right}
+.t2-tel small{font-size:11px;font-weight:700;color:#5B6B7A}
+.t2-tel b{font-size:19px;font-weight:900;letter-spacing:.4px;direction:ltr}
+.pcw-header .pcw-wa-round .elementor-button{min-height:48px;font-size:16px!important;font-weight:800!important}
+@media(max-width:700px){.t2-tel{display:none}.pcw-header .pc-logo-h{height:42px!important}}
+
+/* --- hero: the real photo is the first thing people see --- */
+.e1a2b559{background-color:var(--t2-navy)!important;background-image:none!important;overflow:hidden;padding:96px 24px 60px!important;border-radius:0!important}
+.t2-herobg{position:absolute;inset:0;z-index:0}
+.t2-herobg img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block;filter:saturate(1.12) contrast(1.04)}
+.t2-herobg::after{content:'';position:absolute;inset:0;background:linear-gradient(270deg,rgba(10,34,54,.94) 0%,rgba(10,34,54,.8) 36%,rgba(10,34,54,.28) 70%,rgba(10,34,54,.08) 100%),linear-gradient(0deg,rgba(10,34,54,.92) 0%,transparent 30%)}
+.e1a2b559>.in{flex-direction:column!important;align-items:flex-start!important;gap:34px!important}
+.pcw-hero-main{width:100%!important;max-width:800px;text-align:right!important}
+.pcw-hero-main,.pcw-hero-main .elementor-heading-title,.pcw-hero-main .txt{text-align:right!important}
+.pcw-hero-main .pcw-badge .elementor-heading-title{margin-inline:0!important;background:rgba(201,162,39,.12)!important;border-color:rgba(201,162,39,.6)!important;color:var(--t2-gold2)!important;font-size:14px}
+.pcw-hero-main h1{font-size:clamp(38px,5.6vw,70px)!important;line-height:1.06!important;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.pcw-hero-main .pcw-g{background:none!important;-webkit-text-fill-color:var(--t2-gold)!important;color:var(--t2-gold)!important;filter:none!important}
+.pcw-hero-main .txt{color:#DCE6EE!important;font-size:clamp(17px,2vw,20px)!important;max-width:600px}
+.pcw-hero-main .e1a2b353{justify-content:flex-start!important;gap:12px!important;flex-wrap:wrap}
+.pcw-hero-main .e1a2b353 .bw{justify-content:flex-start!important}
+/* every WhatsApp button is WhatsApp-green, everywhere */
+.pcw-btn-ice .elementor-button[href*="wa.me"],.pc-btn[href*="wa.me"]{background-image:linear-gradient(135deg,#2BE070,#128C7E)!important;background-color:#25D366!important;color:#fff!important;box-shadow:0 0 0 4px rgba(37,211,102,.14),0 10px 28px rgba(37,211,102,.38)!important}
+.pcw-hero-main .pcw-btn-ice .elementor-button{font-size:20px!important;font-weight:800!important;padding:19px 30px!important;border-radius:14px!important}
+.pcw-hero-main .pcw-btn-ice .elementor-button svg{width:26px;height:26px}
+.pcw-hero-main .pcw-btn-ghost .elementor-button{border:1.5px solid rgba(233,207,122,.75)!important;color:#fff!important;background:rgba(10,34,54,.45)!important;padding:18px 24px!important;border-radius:14px!important}
+/* stats */
+.pcw-hero-main .e1a2b22b{gap:10px!important;justify-content:flex-start!important;margin-top:6px}
+.pcw-stat{background:rgba(10,34,54,.6)!important;border:1px solid rgba(201,162,39,.4)!important;border-radius:14px!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.pcw-stat .elementor-counter-number-wrapper{background:none!important;-webkit-text-fill-color:var(--t2-gold2)!important;color:var(--t2-gold2)!important;font-family:Heebo,sans-serif!important;font-weight:900}
+/* trust strip (was the glass card) */
+.pcw-glass{width:100%!important;background:rgba(10,34,54,.72)!important;border:1px solid rgba(233,207,122,.28)!important;border-radius:18px!important;box-shadow:0 18px 50px rgba(0,0,0,.35)!important;padding:18px 20px!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pcw-glass .pcw-rows ul{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px!important}
+.pcw-glass .pcw-rows li{margin:0!important;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:12px!important;align-items:flex-start!important}
+.pcw-glass .pcw-rows li svg{color:var(--t2-gold2)!important}
+.pcw-glass .pcw-chip ul{justify-content:flex-start!important}
+.pcw-glass .pcw-chip li{background:rgba(201,162,39,.1)!important;border-color:rgba(201,162,39,.4)!important}
+.pcw-glass .pcw-chip li svg{color:var(--t2-gold)!important}
+@media(max-width:900px){.pcw-glass .pcw-rows ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){
+ .e1a2b559{padding:190px 18px 30px!important}
+ .t2-herobg{bottom:auto;height:520px}
+ .t2-herobg img{object-position:40% 30%}
+ .t2-herobg::after{background:linear-gradient(180deg,rgba(10,34,54,0) 0%,rgba(10,34,54,.18) 24%,rgba(10,34,54,.84) 50%,rgba(10,34,54,1) 100%)}
+ .pcw-hero-main h1{font-size:clamp(32px,9vw,40px)!important;text-shadow:0 2px 14px rgba(5,18,30,.85)}
+ .pcw-hero-main .txt{font-size:16.5px!important;text-shadow:0 1px 10px rgba(5,18,30,.8)}
+ .e1a2b559>.in{gap:22px!important}
+ .pcw-hero-main .e1a2b353{flex-direction:column;align-items:stretch!important}
+ .pcw-hero-main .e1a2b353 .w,.pcw-hero-main .e1a2b353 .bw,.pcw-hero-main .e1a2b353 .elementor-button{width:100%!important;justify-content:center!important}
+ .pcw-hero-main .e1a2b22b{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+ .pcw-hero-main .e1a2b22b .pcw-stat{width:auto!important;padding:10px 4px!important}
+ .pcw-glass{padding:14px!important}
+ .pcw-glass .pcw-rows ul{grid-template-columns:1fr}
+}
+
+/* --- section rhythm: navy + gold instead of black + neon --- */
+.pcw-dark{background-color:var(--t2-navy)!important;background-image:radial-gradient(ellipse 70% 45% at 50% -10%,rgba(15,60,95,.9) 0%,transparent 65%)!important}
+.pcw-header.pcw-dark{background:#fff!important}
+.pcw-eyebrow .elementor-heading-title{color:#9A7A12!important;letter-spacing:2px!important;font-weight:800!important}
+.pcw-dark .pcw-eyebrow .elementor-heading-title{color:var(--t2-gold2)!important}
+.pcw-dark .pcw-g{background:none!important;-webkit-text-fill-color:var(--t2-gold2)!important;color:var(--t2-gold2)!important}
+.pcw-g{background:none!important;-webkit-text-fill-color:#1B5FA8!important;color:#1B5FA8!important}
+.pcw-card,.pcw-soft{border-radius:18px!important;box-shadow:0 1px 2px rgba(10,34,54,.05),0 10px 30px rgba(10,34,54,.07)!important;border:1px solid #E4E9F0!important}
+.pcw-dark .pcw-card,.pcw-dark .pcw-glasscard{background:rgba(255,255,255,.05)!important;border:1px solid rgba(233,207,122,.22)!important;box-shadow:none!important}
+.pcw-gal .elementor-widget-container,.pcw-gal figure{border-radius:14px!important;box-shadow:0 8px 24px rgba(10,34,54,.14)}
+
+/* --- mobile action bar: call / WhatsApp / quote --- */
+@media(max-width:1100px){
+ .pcw-mobilebar{background:var(--t2-navy)!important;border-top:2px solid var(--t2-gold)!important;grid-template-columns:1fr 1.25fr 1.25fr!important}
+ .nx-mb-call{background:var(--t2-navy)!important}
+ .nx-mb-wa{background:linear-gradient(135deg,#2BE070,#128C7E)!important;font-size:17px!important}
+ .nx-mb-q{background:linear-gradient(135deg,var(--t2-gold2),var(--t2-gold))!important;color:var(--t2-navy)!important}
+ .nx-mb-q svg{color:var(--t2-navy)!important}
+}
+
+/* --- generic headings + pricing emphasis --- */
+main h1,main h2{font-family:'Frank Ruhl Libre','Heebo',serif!important;letter-spacing:0!important}
+.pc-eyebrow{color:#9A7A12!important;letter-spacing:2px!important}
+.pc-pcard{border-top:4px solid var(--t2-gold)!important;border-radius:16px!important}
+.pc-pcard li{align-items:center}
+.pc-pcard li b{font-size:19px!important;font-weight:900!important;color:var(--t2-navy2)!important}
+.pc-pcard li:last-child{background:linear-gradient(90deg,rgba(201,162,39,.12),transparent);margin-inline:-22px;padding-inline:22px}
+
+/* --- review pass: readability + tap targets --- */
+.t2-nw{white-space:nowrap}
+.pcw-gal figcaption{background:linear-gradient(transparent,rgba(10,34,54,.92) 55%)!important;padding:46px 12px 12px!important;font-size:13.5px!important;line-height:1.3!important}
+.pcw-table .pcw-tw{background:linear-gradient(90deg,#fff 30%,rgba(255,255,255,0)) left/40px 100% no-repeat local,linear-gradient(90deg,rgba(10,34,54,.22),rgba(10,34,54,0)) left/16px 100% no-repeat scroll,#fff!important}
+.pcw-table .pcw-tw table{background:transparent!important}
+.pcw-brand .txt p{font-size:14px!important;color:#D3DEE8!important;line-height:1.55!important}
+.pcw-brand .pcw-eyebrow .elementor-heading-title{font-size:12px!important}
+footer .txt a{display:inline-block;padding:9px 0}
+main .pcw-dark h1:not(.e1a2b2bf){font-size:clamp(30px,3.4vw,50px)!important;line-height:1.15!important}
+.pcw-dark .elementor-button .elementor-button-text{white-space:nowrap}
+@media(min-width:1101px){.pcw-float{bottom:26px!important}}
+
+/* --- floating WhatsApp: back on phones too, and it "breathes" --- */
+@keyframes t2Breath{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 24px rgba(37,211,102,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 24px rgba(37,211,102,.45)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 24px rgba(37,211,102,.45)}}
+.pcw-float .elementor-button{animation:pcwFloat 3s ease-in-out infinite,t2Breath 2.2s ease-out infinite!important}
+.pcw-header .pcw-wa-round .elementor-button{animation:t2Breath 2.6s ease-out infinite}
+@media(max-width:767px){
+ .pcw-float{display:block!important;bottom:calc(78px + env(safe-area-inset-bottom,0px))!important;left:14px!important;z-index:8999!important}
+ .pcw-float .elementor-button{width:56px!important;height:56px!important}
+}
+@media (prefers-reduced-motion:reduce){.pcw-float .elementor-button,.pcw-header .pcw-wa-round .elementor-button{animation:none!important}}
+
+/* ===== round 2: panel review (Dec 2026) ===== */
+.t2-lat{font-family:Heebo,sans-serif!important;font-weight:900;letter-spacing:-.5px}
+/* phones: floating WhatsApp only after the first scroll, clear of the bar and the hero buttons */
+@media(max-width:767px){
+ .pcw-float{opacity:0;pointer-events:none;transition:opacity .3s;bottom:calc(76px + env(safe-area-inset-bottom,0px))!important}
+ .t2-sc .pcw-float{opacity:1;pointer-events:auto}
+ .pcw-float .elementor-button{width:52px!important;height:52px!important}
+ /* hero: stats above the fold */
+ .e1a2b559{padding-top:150px!important}
+ .pcw-hero-main{gap:12px!important}
+ .pcw-hero-main h1{font-size:clamp(30px,8.6vw,37px)!important}
+ .pcw-hero-main .txt{font-size:15.5px!important;line-height:1.55!important}
+ .pcw-hero-main .pcw-btn-ice .elementor-button{padding:16px 20px!important;font-size:19px!important}
+ .pcw-hero-main .pcw-btn-ghost .elementor-button{padding:12px 20px!important;font-size:15px!important}
+ /* system-type cards: swipe instead of a 3-screen scroll */
+ .e1a2d03b{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;justify-content:flex-start!important;padding:4px 2px 14px;margin-inline:-6px;-webkit-overflow-scrolling:touch}
+ .e1a2d03b>.pcw-card{flex:0 0 86%!important;width:86%!important;scroll-snap-align:center}
+ /* brand ranking: 2x2 */
+ .e1a2c314{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important}
+ .e1a2c314>.pcw-brand{width:auto!important;padding:16px 10px!important}
+}
+/* brand cards: navy + gold leader */
+.pcw-brand{background:linear-gradient(160deg,#123a5c 0%,#0A2236 100%)!important;border:1.5px solid rgba(233,207,122,.22)!important;box-shadow:0 12px 34px rgba(10,34,54,.22)!important}
+.pcw-brand-top{border:2px solid var(--t2-gold)!important;box-shadow:0 16px 44px rgba(201,162,39,.28)!important}
+.pcw-brand .pcw-score .elementor-heading-title{font-size:clamp(40px,6vw,56px)!important}
+/* price: the VRF line is the headline of each card */
+.pc-pcard li:last-child span{font-weight:800;color:var(--t2-navy)}
+.pc-pcard li:last-child b{font-size:22px!important;color:#8A6A0B!important}
+.pc-pcard li:last-child{border-inline-start:4px solid var(--t2-gold);border-radius:0 0 10px 10px}
+.pc-pricecta .pc-btn,.pc-pricing .pc-btn{min-height:56px}
+/* lead form: navy card, gold action */
+.nx-lead .nx-form{background:var(--t2-navy)!important;border:0!important;border-top:4px solid var(--t2-gold)!important;border-radius:18px!important;box-shadow:0 18px 50px rgba(10,34,54,.25)!important}
+.nx-lead .nx-form label{color:#E8EEF4!important}
+.nx-lead .nx-form button[type=submit],.nx-lead .nx-form .nx-send{background:linear-gradient(135deg,var(--t2-gold2),var(--t2-gold))!important;color:var(--t2-navy)!important;min-height:56px;font-weight:900!important;box-shadow:0 8px 24px rgba(201,162,39,.35)!important}
+.nx-lead .nx-form .pc-formnote,.nx-lead .nx-form small,.nx-lead .nx-form p{color:#B9C7D4!important}
+.nx-lead .nx-form a{color:var(--t2-gold2)!important}
+/* desktop rhythm */
+@media(min-width:1024px){.pc-pricing{padding:64px 20px!important}}
+@media(max-width:767px){.e1a2d03b{align-items:flex-start!important}}
+
+/* ===== round 3: second panel pass ===== */
+@media(max-width:767px){
+ .pcw-glass{padding:12px!important}
+ .pcw-glass .pcw-chip ul{flex-wrap:nowrap!important;overflow-x:auto;gap:8px!important;padding-bottom:4px;justify-content:flex-start!important}
+ .pcw-glass .pcw-chip li{flex:0 0 auto;white-space:nowrap}
+ .pcw-glass .pcw-rows ul{grid-template-columns:1fr 1fr!important;gap:8px!important}
+ .pcw-glass .pcw-rows li{font-size:13px!important;padding:10px!important;line-height:1.35!important}
+ .pcw-mobilebar{grid-template-columns:.8fr 1.5fr 1fr!important;box-shadow:0 -8px 22px rgba(0,0,0,.35)!important}
+ .nx-mb-q{background:var(--t2-navy)!important;color:var(--t2-gold2)!important;box-shadow:inset 0 0 0 1.5px rgba(233,207,122,.55)}
+ .nx-mb-q svg{color:var(--t2-gold2)!important}
+ .pcw-float{left:auto!important;right:12px!important;bottom:calc(82px + env(safe-area-inset-bottom,0px))!important}
+ .nx-lead .nx-form input,.nx-lead .nx-form select{min-height:52px;font-size:16px!important}
+}
+.pc-pcard li:last-child{padding-block:14px!important;background:#FBF5E2!important}
+.pc-pcard li:last-child b{font-size:24px!important}
+.pc-pcard li:not(:last-child) b{font-size:16.5px!important;font-weight:700!important}
+.pcw-card p,.pcw-card .elementor-icon-box-description{font-size:15px!important;color:#334155!important}
+.pcw-dark .pcw-card p,.pcw-dark .pcw-card .elementor-icon-box-description{color:#D3DEE8!important}
+
+/* ===== round 4: proof, ranking basis, shorter page ===== */
+.t2-stars::before{content:'★★★★★';color:var(--t2-gold);letter-spacing:2px;font-style:normal}
+.t2-rev{background:#fff;padding:60px 20px}
+.t2-rev-in{max-width:1180px;margin:0 auto;text-align:center}
+.t2-rev h2{font-size:clamp(28px,4vw,42px);color:var(--t2-navy);margin:0 0 26px;font-weight:900}
+.t2-score{display:inline-flex;align-items:center;gap:8px;font-family:Heebo,sans-serif;font-size:.62em;background:#FBF5E2;border:1px solid rgba(201,162,39,.5);border-radius:999px;padding:4px 14px;vertical-align:middle;margin-inline-start:8px;color:var(--t2-navy)}
+.t2-rvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;text-align:right}
+.t2-rv{margin:0;background:#F6F9FC;border:1px solid #E1E8F0;border-top:4px solid var(--t2-gold);border-radius:16px;padding:20px 20px 16px;display:flex;flex-direction:column;gap:10px}
+.t2-rv blockquote{margin:0;font:400 16px/1.65 Heebo,sans-serif;color:#22313F;flex:1}
+.t2-rv figcaption{font:800 15px Heebo,sans-serif;color:var(--t2-navy)}
+.t2-rv figcaption span{font-weight:400;color:#5B6B7A}
+.t2-rvall{display:inline-block;margin-top:22px;font:800 16px Heebo,sans-serif;color:var(--t2-navy2);padding:10px 4px}
+.t2-basis .txt{background:#FBF5E2!important;border:1px solid rgba(201,162,39,.45);border-inline-start:4px solid var(--t2-gold);border-radius:12px;padding:14px 16px!important;max-width:900px;margin:0 auto 6px}
+.t2-basis .txt p{font-size:15px!important;line-height:1.6!important;color:#2B3947!important;margin:0!important;text-align:right!important}
+.t2-vrfimg{aspect-ratio:16/10!important;object-fit:cover!important}
+.t2-more{display:none}
+@media(max-width:767px){
+ .t2-rev{padding:44px 16px}
+ .t2-rvgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;margin-inline:-4px}
+ .t2-rv{flex:0 0 84%;scroll-snap-align:center}
+ .pcw-tw.t2-clip{max-height:372px;overflow:hidden!important;position:relative}
+ .pcw-tw.t2-clip::after{content:'';position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(transparent,#fff)}
+ .t2-more{display:block;margin:12px auto 0;min-height:48px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--t2-gold);background:#fff;color:var(--t2-navy);font:800 16px Heebo,sans-serif}
+ /* "why us" cards: swipe */
+ .e1a2bcdd{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;justify-content:flex-start!important;align-items:stretch!important;padding:4px 2px 14px}
+ .e1a2bcdd>.pcw-card{flex:0 0 84%!important;width:84%!important;scroll-snap-align:center}
+}
+.t2-basis .txt p.t2-src{margin-top:8px!important;font-size:14px!important;color:#4A5866!important}
+.t2-basis .txt p.t2-src a{color:var(--t2-navy2)!important;font-weight:700;display:inline-block;padding:6px 2px}
