@@ -1883,3 +1883,4 @@ main .pcw-dark h1:not(.e1a2b2bf){font-size:clamp(30px,3.4vw,50px)!important;line
 }
 .t2-basis .txt p.t2-src{margin-top:8px!important;font-size:14px!important;color:#4A5866!important}
 .t2-basis .txt p.t2-src a{color:var(--t2-navy2)!important;font-weight:700;display:inline-block;padding:6px 2px}
+.t2-rvcount{margin:-6px 0 18px;font-size:15px;opacity:.85}.t2-rvcount a{color:inherit;text-decoration:underline}
