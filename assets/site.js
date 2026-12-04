@@ -1,6 +1,6 @@
 (function(){
 document.addEventListener('click',function(e){
-var lk=e.target.closest&&e.target.closest('a[href]');if(lk&&window.gtag){var hr=lk.getAttribute('href')||'';if(hr.indexOf('wa.me')>-1)gtag('event','whatsapp_click');else if(hr.indexOf('tel:')===0)gtag('event','phone_click')}
+var lk=e.target.closest&&e.target.closest('a[href]');if(lk&&window.gtag){var hr=lk.getAttribute('href')||'';if(hr.indexOf('wa.me')>-1||hr.indexOf('tel:')===0){gtag('event',hr.indexOf('tel:')===0?'phone_click':'whatsapp_click');gtag('event','conversion',{send_to:'AW-18594996295/KuZTCL3W8MQdEMfA5KJF',value:1,currency:'ILS'})}}
 var h=document.querySelector('.hdr'),b=document.getElementById('nx-burger');
 if(h&&b){if(e.target.closest('#nx-burger')){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');return}
 if(e.target.closest('.hdr .nav a')){h.classList.remove('open');b.setAttribute('aria-expanded','false')}}
