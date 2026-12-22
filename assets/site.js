@@ -1,6 +1,28 @@
+(function(){var W=2592e6;try{var q=new URLSearchParams(location.search),r=document.referrer||'',rh='',c=null,lb='',paid=0;
+try{rh=new URL(r).hostname}catch(e){}
+var C=function(v,n){return (v||'').toLowerCase().replace(/[^a-z0-9._-]/g,'').slice(0,n)};
+var us=C(q.get('utm_source'),30),um=C(q.get('utm_medium'),20),PM=/^(cpc|ppc|paid|paid_?social|paidsocial|ads?|display|video|pmax)$/.test(um);
+var gk=q.get('gclid')?'gclid':q.get('gbraid')?'gbraid':q.get('wbraid')?'wbraid':'';
+var gv=gk&&/^[A-Za-z0-9_-]{10,200}$/.test(q.get(gk))?q.get(gk):'';
+var ig=/^(ig|instagram)/.test(us)||/(^|\.)instagram\.com$/.test(rh);
+if(gk){c='GA';lb='מודעת גוגל';paid=1}
+else if(us){var L={google:['GA','GO','גוגל'],bing:['BA','BI','בינג'],facebook:['FA','FB','פייסבוק'],fb:['FA','FB','פייסבוק'],meta:['FA','FB','פייסבוק'],ig:['IA','IG','אינסטגרם'],instagram:['IA','IG','אינסטגרם'],youtube:['YA','YT','יוטיוב'],tiktok:['TA','TT','טיקטוק'],linkedin:['LA','LI','לינקדאין']}[us];
+ if(L){c=PM?L[0]:L[1];lb=L[2]+(PM?' (ממומן)':'')}else{c='UT';lb='קישור קמפיין'+(PM?' (ממומן)':'')}paid=PM?1:0}
+else if(q.get('fbclid')){c=ig?'IG':'FB';lb=ig?'אינסטגרם':'פייסבוק'}
+else if(rh&&rh!==location.hostname&&!/(^|\.)practicool\.co\.il$/.test(rh)){
+ var A=[[/chatgpt|openai|perplexity|gemini\.google|copilot|claude\.ai/,'AI','בינה מלאכותית'],[/(^|\.)google\.|com\.google\.android\.googlequicksearchbox/,'GO','גוגל אורגני'],[/(^|\.)bing\.com$/,'BI','בינג'],[/facebook\.com$|(^|\.)fb\.(me|com)$|messenger\.com$/,'FB','פייסבוק'],[/(^|\.)instagram\.com$/,'IG','אינסטגרם'],[/youtube\.com$|youtu\.be$/,'YT','יוטיוב'],[/tiktok\.com$/,'TT','טיקטוק'],[/linkedin\.com$|lnkd\.in$/,'LI','לינקדאין']];
+ c='RF';lb='קישור מאתר אחר';for(var i=0;i<A.length;i++)if(A[i][0].test(rh)){c=A[i][1];lb=A[i][2];break}}
+if(c){var o=null;try{o=JSON.parse(localStorage.getItem('pc_src'))}catch(e){}
+ var oldPaid=o&&o.p&&Date.now()-o.t<W;if(paid||!oldPaid)localStorage.setItem('pc_src',JSON.stringify({c:c,s:lb,k:gk,id:gv,p:paid,t:Date.now()}))}}catch(e){}
+window.pcSrc=function(){try{var o=JSON.parse(localStorage.getItem('pc_src')||'null');if(o&&o.c&&Date.now()-o.t<W)return o}catch(e){}return {c:'DR',s:'ישיר / לא ידוע',k:'',id:'',p:0}};
+window.pcWaTag=function(a){try{var o=pcSrc(),u=new URL(a.href),t=u.searchParams.get('text')||'';if(/ · קוד [A-Z]{2}\)\s*$/.test(t))return;
+var m=t.match(/^([\s\S]*\(נשלח מהאתר[^()]*)\)\s*$/);t=m?m[1]+' · קוד '+o.c+')':(t?t+'\n':'')+'(נשלח מהאתר · קוד '+o.c+')';
+u.searchParams.set('text',t);a.href=u.toString().replace(/\+/g,'%20')}catch(e){}};
+var h=function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)pcWaTag(a)};
+document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();
 (function(){
 document.addEventListener('click',function(e){
-var lk=e.target.closest&&e.target.closest('a[href]');if(lk&&window.gtag){var hr=lk.getAttribute('href')||'';if(hr.indexOf('wa.me')>-1||hr.indexOf('tel:')===0){gtag('event',hr.indexOf('tel:')===0?'phone_click':'whatsapp_click');gtag('event','conversion',{send_to:'AW-18594996295/KuZTCL3W8MQdEMfA5KJF',value:1,currency:'ILS'})}}
+var lk=e.target.closest&&e.target.closest('a[href]');if(lk&&window.gtag){var hr=lk.getAttribute('href')||'';if(hr.indexOf('wa.me')>-1||hr.indexOf('tel:')===0){gtag('event',hr.indexOf('tel:')===0?'phone_click':'whatsapp_click',{lead_source:pcSrc().c});gtag('event','conversion',{send_to:'AW-18594996295/KuZTCL3W8MQdEMfA5KJF',value:1,currency:'ILS'})}}
 var h=document.querySelector('.hdr'),b=document.getElementById('nx-burger');
 if(h&&b){if(e.target.closest('#nx-burger')){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');return}
 if(e.target.closest('.hdr .nav a')){h.classList.remove('open');b.setAttribute('aria-expanded','false')}}
@@ -17,7 +39,7 @@ if(f.__busy)return;f.__busy=true;if(btn){btn.disabled=true;btn.textContent='שו
 var hp=f.querySelector('[name=botcheck]');
 var data={access_key:'0ac1bba8-fb1a-41e3-a861-c75ad4f730e2',subject:'פנייה חדשה מהאתר – '+g('f-name'),from_name:'אתר פרקטי-קור',
 'שם':g('f-name'),'טלפון':g('f-phone'),'עיר / פרויקט':g('f-city'),'סוג לקוח':g('f-who'),'הודעה':g('f-msg'),
-'נשלח מדף':document.body.getAttribute('data-page')||'',botcheck:hp&&hp.checked?true:''};
+'נשלח מדף':document.body.getAttribute('data-page')||'','מקור הגעה':pcSrc().s,'מזהה קליק גוגל':(pcSrc().k?pcSrc().k+': '+pcSrc().id:''),botcheck:hp&&hp.checked?true:''};
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
 .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;
 f.reset();if(btn){btn.textContent='נשלח ✓'}if(window.gtag)gtag('event','generate_lead',{method:'form'});d3.hidden=false;
