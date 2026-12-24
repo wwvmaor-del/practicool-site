@@ -671,7 +671,7 @@ else (function(){var bx=X(BX+BW/2),bz=Z(BY+BH/2),bw=L(BW),bh=L(BH),sg=PW?-1:1;
   [[0,-(w/2+e/2),w+2*e,e],[0,w/2+e/2,w+2*e,e],[-(w/2+e/2),0,e,w],[w/2+e/2,0,e,w]].forEach(function(r){S.box(r[2],0.012,r[3],hx+r[0],gy-0.004,hz+r[1],{c:0x596168,g:'gypA'});});
   S.cyl(0.008,0.004,hx+w/2-0.05,gy-0.007,hz,{c:0xc9ced2,g:'gypA',seg:10});})();
 }
-// ---- יחידה מושלכת נוספת (למשל בחדר ההורים, מעל חדר הרחצה): D.duct2=[{box:[x,y,w,h],dir:'w'|'e'|'n'|'s',pd,ducts:[[...]]}]
+// ---- יחידה נסתרת נוספת (למשל בחדר ההורים, מעל חדר הרחצה): D.duct2=[{box:[x,y,w,h],dir:'w'|'e'|'n'|'s',pd,ducts:[[...]]}]
 // השרשורים שלה נפרדים מ-D.ducts, כדי שחישוב הספיקה של המיני המרכזי לא יתבלבל
 (D.duct2||[]).forEach(function(u){var b=u.box,bx=X(b[0]+b[2]/2),bz=Z(b[1]+b[3]/2),bw=L(b[2]),bh=L(b[3]),y2=D.GYP_Y+0.14;
   S.rbox(bw,0.22,bh,bx,y2,bz,0.018,{c:0xe4e7ea,g:'ceil',sh:55,gl:0.3});
